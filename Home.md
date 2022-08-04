@@ -1,6 +1,6 @@
 ## Definiciones
 
-- **Raycasting:** técnica de representación utilizada en gráficos por computadora y geometría computacional. Es capaz de crear una perspectiva tridimensional en un mapa bidimensional.
+- **Raycasting:** rendering technique to create a 3D perspective in a 2D map.
 - **DDA (Digital Differential Analysis):** fast algorithm typically used on square grids to find which squares a line hits (for example to draw a line on a screen, which is a grid of square pixels)
 
 ## Lógica
