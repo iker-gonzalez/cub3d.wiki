@@ -7,7 +7,7 @@
 
 1. The idea is to check at every side of a wall the ray will encounter. We give each square width 1, so each side of a wall is an integer value and the places in between have a value after the point. Now the step size isn't constant, it depends on the distance to the next side:
 
-![Idea](https://drive.google.com/file/d/1Y8q13TFLcvnhNbR4kkCa-_miY37_Vf6a/view?usp=sharing)
+![](https://drive.google.com/file/d/1Y8q13TFLcvnhNbR4kkCa-_miY37_Vf6a/view?usp=sharing)
 
 ## References
 
