@@ -1,4 +1,4 @@
-## Definiciones
+![](https://drive.google.com/file/d/1Y8q13TFLcvnhNbR4kkCa-_miY37_Vf6a/view?usp=sharing)## Definiciones
 
 - Raycasting: técnica de representación utilizada en gráficos por computadora y geometría computacional. Es capaz de crear una perspectiva tridimensional en un mapa bidimensional
 
